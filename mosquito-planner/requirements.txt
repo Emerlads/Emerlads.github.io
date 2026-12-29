@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+rasterio
+geopandas
+scikit-image
+requests
+pytest

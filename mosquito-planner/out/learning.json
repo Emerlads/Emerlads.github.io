@@ -1,0 +1,89 @@
+{
+ "less runoff": {
+  "fitted": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "error": 0.15,
+  "error_before": 0.33,
+  "before": {
+   "visits": 889,
+   "adult_ha": 202.9,
+   "treated": 0.462
+  },
+  "after": {
+   "visits": 890,
+   "adult_ha": 202.9,
+   "treated": 0.938
+  },
+  "rotation": {
+   "visits": 4332,
+   "adult_ha": 202.9,
+   "treated": 0.316
+  },
+  "after_rain": {
+   "visits": 826,
+   "adult_ha": 202.9,
+   "treated": 0.179
+  }
+ },
+ "leakier soils": {
+  "fitted": [
+   1.0,
+   0.5,
+   1.0
+  ],
+  "error": 0.21,
+  "error_before": 0.29,
+  "before": {
+   "visits": 889,
+   "adult_ha": 211.5,
+   "treated": 0.646
+  },
+  "after": {
+   "visits": 949,
+   "adult_ha": 211.5,
+   "treated": 0.86
+  },
+  "rotation": {
+   "visits": 4332,
+   "adult_ha": 211.5,
+   "treated": 0.386
+  },
+  "after_rain": {
+   "visits": 826,
+   "adult_ha": 211.5,
+   "treated": 0.176
+  }
+ },
+ "everything off": {
+  "fitted": [
+   0.75,
+   2.0,
+   0.5
+  ],
+  "error": 0.17,
+  "error_before": 0.51,
+  "before": {
+   "visits": 889,
+   "adult_ha": 257.4,
+   "treated": 0.253
+  },
+  "after": {
+   "visits": 521,
+   "adult_ha": 257.4,
+   "treated": 0.349
+  },
+  "rotation": {
+   "visits": 4332,
+   "adult_ha": 257.4,
+   "treated": 0.43
+  },
+  "after_rain": {
+   "visits": 826,
+   "adult_ha": 257.4,
+   "treated": 0.376
+  }
+ }
+}
