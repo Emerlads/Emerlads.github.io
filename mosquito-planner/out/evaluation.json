@@ -1,0 +1,219 @@
+{
+ "map": {
+  "lagoon reach (new)": {
+   "auc": 0.885,
+   "lift": 5.2
+  },
+  "lowest ground": {
+   "auc": 0.888,
+   "lift": 5.5
+  },
+  "hollows (old method)": {
+   "auc": 0.589,
+   "lift": 1.8
+  }
+ },
+ "cases": {
+  "baseline": {
+   "model": {
+    "visits": 1743,
+    "adult_ha": 468.3,
+    "treated": 0.944
+   },
+   "rotation": {
+    "visits": 8352,
+    "adult_ha": 468.3,
+    "treated": 0.422
+   },
+   "after_rain": {
+    "visits": 1435,
+    "adult_ha": 468.3,
+    "treated": 0.14
+   }
+  },
+  "half the surge": {
+   "model": {
+    "visits": 1743,
+    "adult_ha": 485.9,
+    "treated": 0.853
+   },
+   "rotation": {
+    "visits": 8352,
+    "adult_ha": 485.9,
+    "treated": 0.412
+   },
+   "after_rain": {
+    "visits": 1435,
+    "adult_ha": 485.9,
+    "treated": 0.169
+   }
+  },
+  "no surge": {
+   "model": {
+    "visits": 1743,
+    "adult_ha": 518.6,
+    "treated": 0.819
+   },
+   "rotation": {
+    "visits": 8352,
+    "adult_ha": 518.6,
+    "treated": 0.397
+   },
+   "after_rain": {
+    "visits": 1435,
+    "adult_ha": 518.6,
+    "treated": 0.184
+   }
+  },
+  "less runoff": {
+   "model": {
+    "visits": 1743,
+    "adult_ha": 443.7,
+    "treated": 0.455
+   },
+   "rotation": {
+    "visits": 8352,
+    "adult_ha": 443.7,
+    "treated": 0.464
+   },
+   "after_rain": {
+    "visits": 1435,
+    "adult_ha": 443.7,
+    "treated": 0.205
+   }
+  },
+  "more runoff": {
+   "model": {
+    "visits": 1743,
+    "adult_ha": 421.7,
+    "treated": 0.691
+   },
+   "rotation": {
+    "visits": 8352,
+    "adult_ha": 421.7,
+    "treated": 0.557
+   },
+   "after_rain": {
+    "visits": 1435,
+    "adult_ha": 421.7,
+    "treated": 0.143
+   }
+  },
+  "eggs need 3 dry days": {
+   "model": {
+    "visits": 1743,
+    "adult_ha": 524.9,
+    "treated": 0.915
+   },
+   "rotation": {
+    "visits": 8352,
+    "adult_ha": 524.9,
+    "treated": 0.43
+   },
+   "after_rain": {
+    "visits": 1435,
+    "adult_ha": 524.9,
+    "treated": 0.141
+   }
+  },
+  "eggs need 10 dry days": {
+   "model": {
+    "visits": 1743,
+    "adult_ha": 347.1,
+    "treated": 0.946
+   },
+   "rotation": {
+    "visits": 8352,
+    "adult_ha": 347.1,
+    "treated": 0.419
+   },
+   "after_rain": {
+    "visits": 1435,
+    "adult_ha": 347.1,
+    "treated": 0.13
+   }
+  },
+  "slower growth": {
+   "model": {
+    "visits": 1743,
+    "adult_ha": 446.7,
+    "treated": 0.947
+   },
+   "rotation": {
+    "visits": 8352,
+    "adult_ha": 446.7,
+    "treated": 0.459
+   },
+   "after_rain": {
+    "visits": 1435,
+    "adult_ha": 446.7,
+    "treated": 0.153
+   }
+  },
+  "leakier soils": {
+   "model": {
+    "visits": 1743,
+    "adult_ha": 407.5,
+    "treated": 0.638
+   },
+   "rotation": {
+    "visits": 8352,
+    "adult_ha": 407.5,
+    "treated": 0.448
+   },
+   "after_rain": {
+    "visits": 1435,
+    "adult_ha": 407.5,
+    "treated": 0.221
+   }
+  },
+  "local rain differs from the gauge": {
+   "model": {
+    "visits": 1743,
+    "adult_ha": 338.6,
+    "treated": 0.885
+   },
+   "rotation": {
+    "visits": 8352,
+    "adult_ha": 338.6,
+    "treated": 0.431
+   },
+   "after_rain": {
+    "visits": 1435,
+    "adult_ha": 338.6,
+    "treated": 0.203
+   }
+  },
+  "everything off": {
+   "model": {
+    "visits": 1743,
+    "adult_ha": 276.1,
+    "treated": 0.267
+   },
+   "rotation": {
+    "visits": 8352,
+    "adult_ha": 276.1,
+    "treated": 0.508
+   },
+   "after_rain": {
+    "visits": 1435,
+    "adult_ha": 276.1,
+    "treated": 0.37
+   }
+  }
+ },
+ "crew_sizes_everything_off": {
+  "4": 0.236,
+  "8": 0.268,
+  "20": 0.277
+ },
+ "satellite": {
+  "dates": 77,
+  "rho": -0.22,
+  "p": 0.0548,
+  "rho_same_month": -0.08,
+  "p_same_month": 0.5
+ },
+ "blocks": 203,
+ "marsh_ha": 217.6
+}

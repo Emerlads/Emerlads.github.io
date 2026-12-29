@@ -1,0 +1,25 @@
+# Everything a district would tune. Defaults are literature-style starting points, not local calibration.
+[water]
+surge_share = 1.0            # share of the ocean gauge's weather-driven rise that reaches the lagoon
+wet_m = 0.02                 # standing water this deep counts as flooded
+runoff_multiplier = 1.5
+[seepage_mm]                 # daily loss by soil drainage class, on top of evaporation
+"Very poorly drained" = 1.0
+"Poorly drained" = 4.0
+"Somewhat poorly drained" = 10.0
+other = 20.0
+[eggs]
+dry_days = 5                 # damp, exposed days needed before a flood can hatch eggs
+[growth]                     # flood to adult; UF/IFAS gives 5 to 15 days for larvae depending on temperature
+warm_c = 30.0
+warm_days = 6.0
+cool_c = 18.0
+cool_days = 15.0
+stop_c = 12.0
+[blocks]
+size_m = 150                 # treatment block, about what one crew stop or drone load covers
+min_hatch_ha = 0.1
+[crew]
+stops_per_day = 12
+inspect_after_days = 2
+start = [-80.3950, 27.6386]  # lon, lat of the yard (placeholder: central Vero Beach)
